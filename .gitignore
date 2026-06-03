@@ -1,0 +1,18 @@
+# Data files(too large for Github)
+train.csv
+test.csv
+sample_submission.csv
+#python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+
+# Jupyter chechpoints
+.ipyb_checkpoints
+# OS files
+.DS_Store
+Thumb.db
+# Plots
+plots/
