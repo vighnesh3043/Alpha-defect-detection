@@ -1,5 +1,4 @@
 # Alpha Defect Detection in Hot Rolling Mills
-## Hackathon Solution — Approach & Documentation
 
 ---
 
